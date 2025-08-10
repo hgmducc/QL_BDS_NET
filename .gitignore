@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.ide
+*.cache
+*.log
+packages/
+*.nupkg
+.vscode/
+*.db
